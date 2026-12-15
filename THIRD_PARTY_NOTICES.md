@@ -1,6 +1,6 @@
 # Third-party notices
 
-The interactive diagrams under `docs/diagrams/` include the Archify viewer. Its code is distributed under the MIT license, reproduced below. Project-authored diagram content is Apache-2.0.
+The interactive diagrams under `docs/diagrams/` include the Archify viewer. Its code is distributed under the MIT license, reproduced below. Project-authored diagram content is MIT-licensed.
 
 MIT License
 
